@@ -1,0 +1,18 @@
+{
+  "source": {
+    "type": "swagger-url",
+    "url": "http://localhost:8080/v2/api-docs",
+    "fallback": {
+      "type": "spring-boot",
+      "scanDirs": ["src/main/java"]
+    }
+  },
+  "modules": {
+    "sys": { "dir": "system-module", "prefix": "/system" },
+    "biz": { "dir": "business-module", "prefix": "/business" },
+    "wms": { "dir": "wms-module", "prefix": "/wms" }
+  },
+  "targets": [
+    { "platform": "apifox", "projectId": "1234567", "folder": "system" }
+  ]
+}

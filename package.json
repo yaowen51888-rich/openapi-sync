@@ -1,0 +1,35 @@
+{
+  "name": "openapi-sync",
+  "version": "0.1.0",
+  "description": "Sync OpenAPI/Swagger docs to Apifox, Postman, and more. CLI + Claude Code Skill.",
+  "bin": {
+    "openapi-sync": "bin/cli.js"
+  },
+  "main": "src/pipeline.js",
+  "files": [
+    "bin/",
+    "scripts/",
+    "src/",
+    "prompts/",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "test": "node -e \"require('./src/pipeline'); console.log('smoke test passed')\""
+  },
+  "keywords": [
+    "openapi",
+    "swagger",
+    "apifox",
+    "postman",
+    "api-docs",
+    "sync",
+    "import",
+    "spring-boot",
+    "claude-code-skill"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

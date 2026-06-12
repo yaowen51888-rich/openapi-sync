@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "apifox": {
+      "baseUrl": "https://api.apifox.com",
+      "token": "your-apifox-personal-access-token",
+      "defaultTeamId": "your-team-id",
+      "defaultProjectId": ""
+    }
+  }
+}
